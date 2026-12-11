@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dilekçe · Örnek tasarım</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; form-action 'self'; base-uri 'none'; object-src 'none'">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fff,#121418);--ink:light-dark(#15171c,#e8e9ec);--mut:light-dark(#555a63,#a9aeb8);
+ --kase:light-dark(#2a3d9c,#9aaaff);--cizgi:light-dark(#d9dbe0,#30333a);--yuzey:light-dark(#f4f5f7,#1a1c21);--hata:light-dark(#a3122a,#ff8a9b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:var(--kase);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--kase);outline-offset:3px}h1:focus{outline:none}
+h1,h2,h3{font-weight:600;line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,4.6vw,52px)}h2{font-size:26px}h3{font-size:21px}
+p{margin:0 0 1em}
+.ui{font-family:"Work Sans",system-ui,sans-serif}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 14px;z-index:9}.skip:focus{left:8px}
+header{border-bottom:1px solid var(--cizgi);background:var(--bg);position:sticky;top:0;z-index:5}
+.hd{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px);display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{color:var(--ink);text-decoration:none;margin-right:auto;font:600 20px/1.1 "Source Serif 4",serif}
+#nav{display:flex;gap:2px;align-items:center;font:400 16px "Work Sans",sans-serif}
+#nav a{color:var(--ink);text-decoration:none;padding:10px 12px}
+#nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--kase);text-decoration-thickness:2px;text-underline-offset:6px}
+#nav a.cta{color:var(--kase);font-weight:600;border:1.5px solid var(--kase);margin-left:8px}
+#menu{display:none;background:none;border:1px solid var(--ink);color:var(--ink);font:600 15px "Work Sans";padding:10px 14px;min-height:44px}
+/* belge düzeni */
+.belge{max-width:1120px;margin:0 auto;padding:clamp(40px,6vw,88px) max(4vw,18px) clamp(56px,7vw,104px)}
+.ust{text-align:center;margin:0 auto clamp(40px,5vw,64px);max-width:720px}
+.ust .kim{font:400 16px "Work Sans",sans-serif;color:var(--mut);margin-top:14px}
+.b{display:grid;grid-template-columns:200px minmax(0,680px);gap:0 40px;justify-content:center;margin-bottom:34px}
+.b>.lb{font:600 15px/1.9 "Work Sans",sans-serif;letter-spacing:.04em;text-align:right;padding-top:2px}
+.b ol{margin:0;padding-left:1.6em}.b ol li{padding-left:.3em;margin-bottom:.9em}
+.b .icerik>p:last-child{margin-bottom:0}
+.alt{display:grid;grid-template-columns:200px minmax(0,680px);gap:0 40px;justify-content:center;margin-top:56px}
+.imza{grid-column:2;display:flex;justify-content:flex-end;align-items:center;gap:20px;text-align:right}
+.imza .ad{font-size:17px}.imza svg{flex:none}
+.kase{width:150px;height:150px;transform:rotate(-12deg);color:var(--kase);opacity:.9}
+.btn{display:inline-block;background:var(--kase);color:var(--bg);font:600 16px "Work Sans",sans-serif;text-decoration:none;padding:13px 22px;min-height:46px}
+.alan{border-top:1px solid var(--cizgi);padding:20px 0}.alan:last-child{border-bottom:1px solid var(--cizgi)}
+.alan h3{margin-bottom:6px}.alan p{margin:0;color:var(--mut)}
+.kunye{display:grid;grid-template-columns:11em minmax(0,1fr);margin:0;border-top:1px solid var(--cizgi)}
+.kunye dt,.kunye dd{margin:0;padding:12px 0;border-bottom:1px solid var(--cizgi)}.kunye dt{color:var(--mut);font:15px/1.9 "Work Sans",sans-serif}
+.yayin{border-top:1px solid var(--cizgi);padding:22px 0}.yayin:last-child{border-bottom:1px solid var(--cizgi)}
+.yayin h3{font-size:23px;margin:4px 0 8px}.yayin h3 a{color:var(--ink);text-decoration:none}.yayin h3 a:hover{text-decoration:underline}
+.meta{font:15px "Work Sans",sans-serif;color:var(--mut)}
+.filtre{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.filtre button{font:15px "Work Sans";background:none;border:1px solid var(--cizgi);color:var(--ink);padding:9px 14px;min-height:44px;cursor:pointer}
+.filtre button[aria-pressed=true]{border-color:var(--kase);color:var(--kase);box-shadow:inset 0 0 0 1px var(--kase);font-weight:600}
+/* form: dilekçedeki doldurulacak satırlar */
+.f{display:grid;gap:26px}
+.f-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+.f-row{display:grid;gap:4px;margin:0;align-content:start}
+.f label,.f legend{font:600 15px "Work Sans",sans-serif}
+.f input:not([type=radio]):not([type=checkbox]),.f select,.f textarea{font:18px "Source Serif 4",serif;color:var(--ink);background:transparent;border:0;border-bottom:1.5px solid var(--mut);padding:10px 2px;min-height:48px;width:100%;border-radius:0}
+.f textarea{border:1.5px solid var(--mut);padding:10px}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--kase);box-shadow:0 2px 0 0 var(--kase)}
+.f textarea:focus{box-shadow:0 0 0 1px var(--kase)}
+.f [aria-invalid=true]{border-color:var(--hata)!important;border-bottom-width:3px!important}
+.f-set{border:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 22px}.f-set legend{margin-bottom:6px;padding:0}
+.f-opt,.f-chk{font:400 17px "Source Serif 4",serif!important;display:flex;gap:10px;align-items:flex-start;min-height:44px;padding-top:10px}
+.f-opt input,.f-chk input{width:20px;height:20px;accent-color:var(--kase);margin:4px 0 0;flex:none}
+.f-opt-l{font-weight:400;color:var(--mut)}
+.f-hint{font:14px/1.5 "Work Sans",sans-serif;color:var(--mut);margin:4px 0 0}.f-err{font:600 15px "Work Sans",sans-serif;color:var(--hata);margin:4px 0 0}.f-err:empty{display:none}
+.f-hp{position:absolute;left:-9999px;height:1px;overflow:hidden}
+.f-btn{background:var(--kase);color:var(--bg);border:0;font:600 17px "Work Sans";padding:14px 24px;min-height:52px;cursor:pointer;justify-self:start}
+.f-ok{border:1.5px solid var(--kase);padding:24px}.f-ok h2{margin-bottom:10px}
+.kv h2{font-size:22px;margin:28px 0 8px}
+footer{border-top:1px solid var(--cizgi);font:15px/1.6 "Work Sans",sans-serif;color:var(--mut)}
+footer .ic{max-width:1120px;margin:0 auto;padding:40px max(4vw,18px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+footer p{margin:0 0 4px}footer b{color:var(--ink)}
+.not{font:14px/1.5 "Work Sans",sans-serif;color:var(--mut)}
+#cerez{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;background:var(--ink);color:var(--bg);padding:16px 18px;display:flex;gap:16px;align-items:center;z-index:9;font:15px "Work Sans",sans-serif}
+#cerez[hidden]{display:none}#cerez p{margin:0}#cerez button{background:var(--bg);color:var(--ink);border:0;font:600 15px "Work Sans";padding:10px 16px;min-height:44px;cursor:pointer;flex:none}
+@media(max-width:900px){
+ #menu{display:block}#nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);flex-direction:column;align-items:stretch;padding:8px max(4vw,18px) 18px;border-bottom:1px solid var(--cizgi)}
+ #nav.acik{display:flex}#nav a{padding:14px 0;border-bottom:1px solid var(--cizgi)}#nav a.cta{text-align:center;margin:12px 0 0;padding:14px}
+ .b,.alt{grid-template-columns:minmax(0,1fr)}.b>.lb{text-align:left;margin-bottom:6px;color:var(--kase)}.imza{grid-column:1}footer .ic{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){body{font-size:17px}.f-two{grid-template-columns:minmax(0,1fr)}.kunye{grid-template-columns:minmax(0,1fr)}.kunye dt{border:0;padding-bottom:0}.kase{width:116px;height:116px}.imza{gap:12px}}
+@media(prefers-reduced-motion:no-preference){.kase.bas{animation:bas .5s cubic-bezier(.3,1.4,.5,1) .5s both}@keyframes bas{from{transform:rotate(-12deg) scale(1.5);opacity:0}}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header><div class="hd">
+ <a class="logo" href="#ana">Yalın Hukuk Bürosu</a>
+ <button id="menu" aria-expanded="false" aria-controls="nav">Menü</button>
+ <nav id="nav" aria-label="Ana menü">
+  <a data-nav href="#hakkinda">Hakkında</a><a data-nav href="#calisma">Çalışma alanları</a><a data-nav href="#makaleler">Makaleler</a><a data-nav href="#iletisim">İletişim</a><a data-nav class="cta" href="#randevu">Randevu al</a>
+ </nav></div></header>
+<main id="main"></main>
+<footer><div class="ic">
+ <div><p><b>Yalın Hukuk Bürosu</b></p><p>Av. Deniz Yalın, İstanbul Barosu</p><p>Sicil no 00000 (örnek)</p></div>
+ <div><p>Örnek Mah. Adliye Sokak No: 4 Kat: 3</p><p>Kadıköy / İstanbul</p><p>0216 000 00 00</p></div>
+ <div><p><a href="#kvkk">KVKK aydınlatma metni</a></p><p class="not">Bu sitedeki yazılar genel bilgilendirme amaçlıdır, hukuki görüş yerine geçmez.</p><p class="not">Örnek tasarımdır; isimler ve numaralar kurgusaldır.</p></div>
+</div></footer>
+<div id="cerez" role="region" aria-label="Çerez bilgisi" hidden><p>Bu site yalnızca zorunlu çerezleri kullanır. <a href="#kvkk" style="color:inherit">Ayrıntılar</a></p><button type="button">Anladım</button></div>
+<script>{
+/* Ortak içerik — tüm isimler ve bilgiler örnektir (kurgusal). */
+const C={
+  buro:'Yalın Hukuk Bürosu',
+  av:'Av. Deniz Yalın',
+  baro:'İstanbul Barosu',sicil:'Sicil no 00000 (örnek)',tbb:'TBB sicil no 000000 (örnek)',
+  baslangic:2011,okul:'İstanbul Üniversitesi Hukuk Fakültesi (2010)',
+  yl:'Özel hukuk yüksek lisansı, Galatasaray Üniversitesi (2014)',
+  diller:'Türkçe, İngilizce, Almanca',
+  adres:['Örnek Mah. Adliye Sokak No: 4 Kat: 3','Kadıköy / İstanbul'],
+  tel:'0216 000 00 00',eposta:'iletisim@sinekarasu.av.tr',kep:'ornek@hs01.kep.tr',
+  saat:[['Pazartesi – Cuma','09.00 – 18.00'],['Cumartesi','Randevu ile'],['Pazar','Kapalı']],
+  alanlar:[
+    {id:'aile',ad:'Aile hukuku',kisa:'Boşanma, velayet, nafaka ve mal rejimi',
+     uzun:'Anlaşmalı ve çekişmeli boşanma, velayet ve kişisel ilişki düzenlemesi, nafaka, mal rejiminin tasfiyesi ve koruma tedbirleri süreçlerinde danışmanlık ve takip.'},
+    {id:'is',ad:'İş hukuku',kisa:'İşçi ve işveren ilişkileri, işe iade',
+     uzun:'İş sözleşmelerinin hazırlanması, fesih süreçleri, işe iade ve işçilik alacakları davaları, arabuluculuk aşamasında temsil.'},
+    {id:'gayrimenkul',ad:'Gayrimenkul ve kira',kisa:'Tapu, kira, tahliye ve kat mülkiyeti',
+     uzun:'Kira sözleşmeleri, kira bedelinin tespiti, tahliye, tapu iptal ve tescil, ortaklığın giderilmesi ve kat mülkiyeti uyuşmazlıkları.'},
+    {id:'miras',ad:'Miras hukuku',kisa:'Mirasçılık, vasiyet, tenkis ve paylaşım',
+     uzun:'Mirasçılık belgesi, vasiyetname düzenlenmesi ve iptali, tenkis, mirasın reddi ve terekenin paylaşımı işlemleri.'},
+    {id:'ticaret',ad:'Ticaret ve sözleşmeler',kisa:'Şirket işleri, sözleşme ve alacak takibi',
+     uzun:'Şirket kuruluşu ve genel kurul işlemleri, ticari sözleşmelerin hazırlanması ve incelenmesi, icra takibi ve alacak davaları.'},
+    {id:'ceza',ad:'Ceza hukuku',kisa:'Soruşturma ve kovuşturma aşamaları',
+     uzun:'Soruşturma ve kovuşturma aşamalarında şüpheli, sanık, müşteki ve katılan vekilliği; ifade ve duruşmalarda hazır bulunma.'}
+  ],
+  makaleler:[
+    {t:'Kira bedelinin tespiti davasında beş yıl kuralı',k:'Gayrimenkul ve kira',d:'2026-11-18',o:6,
+     oz:'Türk Borçlar Kanunu m. 344 uyarınca beş yılı dolduran kira ilişkilerinde yeni bedelin nasıl belirlendiğini ve hâkimin dikkate aldığı ölçütleri inceliyoruz.'},
+    {t:'Arabuluculuk zorunluluğu hangi iş davalarında aranır?',k:'İş hukuku',d:'2026-10-29',o:5,
+     oz:'7036 sayılı Kanun ile getirilen dava şartı arabuluculuğun kapsamı, süreleri ve son toplantı tutanağının sonuçları.'},
+    {t:'Edinilmiş mallara katılma rejiminde değer artış payı',k:'Aile hukuku',d:'2026-10-07',o:8,
+     oz:'Eşlerden birinin diğerine ait mala yaptığı katkının boşanmada nasıl hesaplandığına dair Yargıtay kararlarının özeti.'},
+    {t:'Mirasın reddi için üç aylık süre ne zaman başlar?',k:'Miras hukuku',d:'2026-09-16',o:4,
+     oz:'Ret süresinin başlangıcı, sürenin kaçırılması hâlinde başvurulabilecek yollar ve terekenin borca batık olması durumu.'},
+    {t:'Ticari defterlerin delil olarak kullanılması',k:'Ticaret ve sözleşmeler',d:'2026-08-27',o:7,
+     oz:'HMK m. 222 çerçevesinde ticari defterlerin lehe ve aleyhe delil olma şartları, açılış ve kapanış onaylarının önemi.'},
+    {t:'Etkin pişmanlık hükümleri ve uygulama sınırları',k:'Ceza hukuku',d:'2026-08-05',o:6,
+     oz:'Malvarlığına karşı suçlarda etkin pişmanlığın şartları ve indirimin hangi aşamada ne oranda uygulandığı.'}
+  ],
+  ilkeler:[
+    ['Gizlilik','Paylaştığınız her bilgi avukatlık sır saklama yükümlülüğü kapsamında korunur.'],
+    ['Açık bilgilendirme','Dosyanızın her aşamasını, olası sonuçları ve süreleri yazılı olarak paylaşırız.'],
+    ['Yazılı ücret sözleşmesi','Ücret, Avukatlık Asgari Ücret Tarifesi esas alınarak işe başlamadan önce yazılı olarak belirlenir.']
+  ]
+};
+const AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+const tarih=s=>{const[y,m,d]=s.split('-').map(Number);return d+' '+AY[m-1]+' '+y};
+const yil=new Date().getFullYear();
+
+/* Görüşme talebi formu: yapı ortak, görünüm her tasarımda ayrı */
+function formHTML(){
+  const opt=C.alanlar.map(a=>`<option value="${a.id}">${a.ad}</option>`).join('');
+  return `<form id="rf" class="f" novalidate>
+  <div class="f-row"><label for="ad">Adınız ve soyadınız</label>
+   <input id="ad" name="ad" autocomplete="name" required maxlength="80" aria-describedby="ad-e"><p class="f-err" id="ad-e"></p></div>
+  <div class="f-two">
+   <div class="f-row"><label for="tel">Telefon</label>
+    <input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="tel-h tel-e"><p class="f-hint" id="tel-h">Örnek: 0532 000 00 00</p><p class="f-err" id="tel-e"></p></div>
+   <div class="f-row"><label for="ep">E-posta</label>
+    <input id="ep" name="ep" type="email" autocomplete="email" required maxlength="120" aria-describedby="ep-e"><p class="f-err" id="ep-e"></p></div>
+  </div>
+  <div class="f-row"><label for="konu">Konu</label>
+   <select id="konu" name="konu" required aria-describedby="konu-e"><option value="">Bir çalışma alanı seçin</option>${opt}<option value="diger">Diğer</option></select><p class="f-err" id="konu-e"></p></div>
+  <div class="f-two">
+   <div class="f-row"><label for="gun">Tercih ettiğiniz gün</label>
+    <input id="gun" name="gun" type="date" required aria-describedby="gun-h gun-e"><p class="f-hint" id="gun-h">Hafta içi bir gün seçin.</p><p class="f-err" id="gun-e"></p></div>
+   <fieldset class="f-row f-set"><legend>Saat aralığı</legend>
+    <label class="f-opt"><input type="radio" name="saat" value="sabah" checked> 09.00 – 12.00</label>
+    <label class="f-opt"><input type="radio" name="saat" value="ogle"> 13.00 – 18.00</label></fieldset>
+  </div>
+  <fieldset class="f-row f-set"><legend>Görüşme şekli</legend>
+   <label class="f-opt"><input type="radio" name="sekil" value="buro" checked> Büroda</label>
+   <label class="f-opt"><input type="radio" name="sekil" value="video"> Görüntülü</label>
+   <label class="f-opt"><input type="radio" name="sekil" value="tel"> Telefonla</label></fieldset>
+  <div class="f-row"><label for="not">Kısaca konu <span class="f-opt-l">(isteğe bağlı)</span></label>
+   <textarea id="not" name="not" rows="4" maxlength="600" aria-describedby="not-h"></textarea>
+   <p class="f-hint" id="not-h">Lütfen burada T.C. kimlik numarası, sağlık bilgisi veya dava dosyası ayrıntısı paylaşmayın. Bunları görüşmede konuşuruz.</p></div>
+  <div class="f-hp" aria-hidden="true"><label for="web">Web siteniz</label><input id="web" name="web" tabindex="-1" autocomplete="off"></div>
+  <div class="f-row"><label class="f-chk"><input type="checkbox" id="kv" name="kv" required aria-describedby="kv-e"> <span><a href="#kvkk">KVKK aydınlatma metnini</a> okudum. Bilgilerimin yalnızca bu görüşme talebi için kullanılacağını biliyorum.</span></label><p class="f-err" id="kv-e"></p></div>
+  <button class="f-btn" type="submit">Görüşme talebini gönder</button>
+  <p class="f-hint">Talebinizi aldıktan sonra bir iş günü içinde sizi arayarak saati birlikte netleştiririz.</p>
+ </form>
+ <div id="rf-ok" class="f-ok" tabindex="-1" hidden></div>`;
+}
+const kurallar={
+  ad:v=>v.trim().length<3?'Adınızı ve soyadınızı yazın.':'',
+  tel:v=>v.replace(/\D/g,'').length<10?'Telefon numarasını alan koduyla birlikte yazın (en az 10 rakam).':'',
+  ep:v=>!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())?'E-posta adresini ad@ornek.com biçiminde yazın.':'',
+  konu:v=>!v?'Görüşmek istediğiniz konuyu seçin.':'',
+  gun:v=>{if(!v)return'Bir gün seçin.';const[y,m,d]=v.split('-').map(Number);const g=new Date(y,m-1,d);const b=new Date();b.setHours(0,0,0,0);
+    if(g<b)return'Bugün veya sonrası için bir gün seçin.';if(g.getDay()===0||g.getDay()===6)return'Hafta sonu yerine hafta içi bir gün seçin.';return''},
+  kv:(v,el)=>!el.checked?'Devam etmek için aydınlatma metnini okuduğunuzu onaylayın.':''
+};
+function bagla(){
+  const f=document.getElementById('rf');if(!f)return;
+  const gun=f.querySelector('#gun');const bt=new Date();bt.setMinutes(bt.getMinutes()-bt.getTimezoneOffset());gun.min=bt.toISOString().slice(0,10);
+  const kontrol=el=>{const r=kurallar[el.id];if(!r)return true;const m=r(el.value,el);const e=document.getElementById(el.id+'-e');
+    e.textContent=m;el.setAttribute('aria-invalid',m?'true':'false');return!m};
+  Object.keys(kurallar).forEach(id=>{const el=f.querySelector('#'+id);
+    el.addEventListener('blur',()=>{if(el.value||el.type==='checkbox')kontrol(el)});
+    el.addEventListener(el.type==='checkbox'||el.tagName==='SELECT'?'change':'input',()=>{if(el.getAttribute('aria-invalid')==='true')kontrol(el)})});
+  f.addEventListener('submit',ev=>{ev.preventDefault();
+    if(f.web.value)return; /* bal küpü dolu: bot */
+    const hatali=Object.keys(kurallar).map(id=>f.querySelector('#'+id)).filter(el=>!kontrol(el));
+    if(hatali.length){hatali[0].focus();return}
+    const ok=document.getElementById('rf-ok');const s=f.sekil.value==='buro'?'büroda':f.sekil.value==='video'?'görüntülü':'telefonla';
+    ok.innerHTML='<h2></h2><p></p><p class="f-hint">Bu bir tasarım örneğidir; talep hiçbir yere gönderilmedi.</p>';
+    ok.querySelector('h2').textContent='Talebiniz alındı';
+    ok.querySelector('p').textContent=f.ad.value.trim()+', '+tarih(f.gun.value)+' için '+s+' görüşme talebinizi aldık. Saati netleştirmek için sizi arayacağız.';
+    f.hidden=true;ok.hidden=false;ok.focus()});
+}
+
+const kase=(bas)=>`<svg class="kase${bas?' bas':''}" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="kc" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>
+<circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="100" cy="100" r="58" fill="none" stroke="currentColor" stroke-width="2"/>
+<text font-family="Work Sans,sans-serif" font-size="17" font-weight="600" fill="currentColor" letter-spacing="2.4"><textPath href="#kc">YALIN HUKUK BÜROSU ✶ KADIKÖY İSTANBUL ✶</textPath></text>
+<text x="100" y="94" text-anchor="middle" font-family="Source Serif 4,serif" font-size="17" font-weight="600" fill="currentColor">Av. Deniz</text>
+<text x="100" y="114" text-anchor="middle" font-family="Source Serif 4,serif" font-size="17" font-weight="600" fill="currentColor">Yalın</text>
+<text x="100" y="134" text-anchor="middle" font-family="Work Sans,sans-serif" font-size="11" fill="currentColor">Sicil 00000</text></svg>`;
+const imzaSvg=`<svg width="150" height="60" viewBox="0 0 150 60" aria-hidden="true" style="color:var(--kase)"><path d="M6 44 C18 10 30 8 28 30 C26 48 18 52 24 36 C32 16 46 14 44 34 C43 44 50 40 56 30 C62 22 64 34 70 34 C78 34 80 18 90 22 C98 26 92 44 102 40 C112 36 116 24 128 26 C136 28 138 34 146 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`;
+const bugun=()=>{const d=new Date();return String(d.getDate()).padStart(2,'0')+'.'+String(d.getMonth()+1).padStart(2,'0')+'.'+d.getFullYear()};
+const imza=(bas)=>`<div class="alt"><div class="imza"><div><div class="ad">${bugun()}</div>${imzaSvg}<div class="ad">Av. Deniz Yalın</div></div>${kase(bas)}</div></div>`;
+const blok=(lb,ic)=>`<div class="b"><div class="lb">${lb}</div><div class="icerik">${ic}</div></div>`;
+const yayin=m=>`<article class="yayin"><div class="meta"><time datetime="${m.d}">${tarih(m.d)}</time>, ${m.k}</div><h3><a href="#makaleler">${m.t}</a></h3><p style="margin:0">${m.oz}</p></article>`;
+const T={
+ana:()=>`<div class="belge"><div class="ust"><h1>Yalın Hukuk Bürosu</h1><p class="kim">Av. Deniz Yalın, İstanbul Barosu</p></div>
+ ${blok('KONU:','<p>Büromuz, çalışma alanlarımız ve sizinle nasıl görüşebileceğimiz hakkında bilgi.</p>')}
+ ${blok('AÇIKLAMALAR:',`<ol>
+  <li>Büro ${C.baslangic} yılından bu yana Kadıköy'de hizmet vermektedir. Her dosya, ilk görüşmeden karara kadar Av. Deniz Yalın tarafından bizzat takip edilir.</li>
+  <li>Çalıştığımız başlıca alanlar şunlardır: ${C.alanlar.map(a=>a.ad.toLocaleLowerCase('tr')).join(', ')}. <a href="#calisma">Her alanın kapsamını okuyun.</a></li>
+  <li>Ücret, Avukatlık Asgari Ücret Tarifesi esas alınarak işe başlamadan önce yazılı olarak belirlenir. Dosyanızın her aşaması size yazılı olarak bildirilir.</li>
+  <li>Paylaştığınız tüm bilgiler avukatlık sır saklama yükümlülüğü kapsamında korunur.</li></ol>`)}
+ ${blok('SONUÇ VE İSTEM:','<p>Yukarıda açıklanan nedenlerle, görüşme için randevu formunu doldurmanızı; acil durumlarda büroyu '+C.tel+' numarasından aramanızı saygılarımızla rica ederiz.</p><a class="btn" href="#randevu">Randevu formunu açın</a>')}
+ ${blok('SON YAYINLAR:',C.makaleler.slice(0,2).map(yayin).join('')+'<p style="margin-top:14px"><a href="#makaleler">Tüm makaleler</a></p>')}
+ ${imza(true)}</div>`,
+hakkinda:()=>`<div class="belge"><div class="ust"><h1>Hakkında</h1><p class="kim">Özgeçmiş</p></div>
+ ${blok('FOTOĞRAF:','<div role="img" aria-label="Fotoğraf alanı" style="width:180px;aspect-ratio:4/5;background:var(--yuzey);border:1px solid var(--cizgi);display:grid;place-items:center;color:var(--mut);font:15px Work Sans">Fotoğraf alanı</div>')}
+ ${blok('KÜNYE:',`<dl class="kunye"><dt>Ad soyad</dt><dd>${C.av}</dd><dt>Baro</dt><dd>${C.baro}, ${C.sicil}</dd><dt>TBB</dt><dd>${C.tbb}</dd><dt>Mesleğe başlama</dt><dd>${C.baslangic}</dd><dt>Eğitim</dt><dd>${C.okul}<br>${C.yl}</dd><dt>Yabancı dil</dt><dd>${C.diller}</dd></dl>`)}
+ ${blok('AÇIKLAMALAR:',`<ol><li>Hukuk fakültesini bitirdikten sonra stajımı İstanbul'da tamamladım ve ${C.baslangic} yılında Kadıköy'de kendi büromu açtım.</li>
+  <li>Büroya gelen işlerin çoğu, bireylerin ve küçük işletmelerin günlük hayatta karşılaştığı uyuşmazlıklardır: kira ilişkileri, iş sözleşmeleri, aile ve miras meseleleri.</li>
+  <li>Bir dosyaya başlamadan önce sürecin nasıl ilerleyeceğini, ne kadar sürebileceğini ve olası sonuçlarını açıkça konuşurum.</li></ol>`)}
+ ${blok('İLKELER:',C.ilkeler.map(i=>`<div class="alan"><h3>${i[0]}</h3><p>${i[1]}</p></div>`).join(''))}
+ ${imza()}</div>`,
+calisma:()=>`<div class="belge"><div class="ust"><h1>Çalışma alanları</h1><p class="kim">Büronun takip ettiği dosyalar</p></div>
+ ${blok('KONU:','<p>Büronun çalıştığı altı alan ve her birinde takip edilen işler. Konunuz burada yoksa randevu formunda “Diğer”i seçin.</p>')}
+ ${blok('ALANLAR:',C.alanlar.map(a=>`<div class="alan"><h3>${a.ad}</h3><p>${a.uzun}</p></div>`).join(''))}
+ ${blok('İSTEM:','<a class="btn" href="#randevu">Randevu formunu açın</a>')}</div>`,
+randevu:()=>`<div class="belge"><div class="ust"><h1>Görüşme talep formu</h1><p class="kim">Formu gönderin, bir iş günü içinde arayıp saati birlikte belirleyelim.</p></div>
+ ${blok('TALEP EDEN:',formHTML())}
+ ${blok('NOT:','<p class="not" style="font-size:15px">İlk görüşmenin ücreti ve süresi telefonda önceden bildirilir. Acil durumlarda '+C.tel+' numarasını arayın.</p>')}</div>`,
+iletisim:()=>`<div class="belge"><div class="ust"><h1>İletişim</h1><p class="kim">Gelmeden önce lütfen randevu alın.</p></div>
+ ${blok('ADRES:',`<p style="font-size:24px;line-height:1.4">${C.adres.join('<br>')}</p>`)}
+ ${blok('İLETİŞİM:',`<dl class="kunye"><dt>Telefon</dt><dd>${C.tel}</dd><dt>E-posta</dt><dd>${C.eposta}</dd><dt>KEP adresi</dt><dd>${C.kep}</dd></dl>`)}
+ ${blok('ÇALIŞMA SAATLERİ:',`<dl class="kunye">${C.saat.map(s=>`<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join('')}</dl>`)}
+ ${blok('HARİTA:','<p class="not" style="font-size:15px">WordPress sürümünde konum, çerez gerektirmeyen OpenStreetMap haritasıyla gösterilecek.</p>')}</div>`,
+makaleler:()=>{const ks=[...new Set(C.makaleler.map(m=>m.k))];
+ setTimeout(()=>{const f=document.querySelector('.filtre');if(!f)return;f.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  f.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));const k=b.dataset.k;const l=C.makaleler.filter(m=>!k||m.k===k);
+  document.getElementById('ml').innerHTML=l.map(yayin).join('');document.getElementById('mn').textContent=l.length+' makale gösteriliyor'})});
+ return `<div class="belge"><div class="ust"><h1>Makaleler</h1><p class="kim">Mevzuat ve yargı kararlarındaki değişiklikler üzerine notlar</p></div>
+ ${blok('SÜZ:',`<div class="filtre" role="group" aria-label="Konuya göre süz"><button aria-pressed="true" data-k="">Tümü</button>${ks.map(k=>`<button aria-pressed="false" data-k="${k}">${k}</button>`).join('')}</div><p id="mn" class="not" aria-live="polite">${C.makaleler.length} makale gösteriliyor</p>`)}
+ ${blok('YAYINLAR:',`<div id="ml">${C.makaleler.map(yayin).join('')}</div>`)}</div>`},
+kvkk:()=>`<div class="belge"><div class="ust"><h1>KVKK aydınlatma metni</h1></div>${blok('METİN:',`<div class="kv">${kvkkHTML()}</div>`)}</div>`
+};
+
+/* Sayfa yönlendirme (#ana, #hakkinda …) */
+const SAYFA={ana:'Ana sayfa',hakkinda:'Hakkında',calisma:'Çalışma alanları',randevu:'Randevu',iletisim:'İletişim',makaleler:'Makaleler',kvkk:'KVKK aydınlatma metni'};
+const NAV=['hakkinda','calisma','makaleler','iletisim'];
+function kvkkHTML(){return `<p>${C.buro} olarak, 6698 sayılı Kişisel Verilerin Korunması Kanunu uyarınca veri sorumlusu sıfatıyla aşağıdaki bilgileri paylaşırız.</p>
+<h2>Hangi verileri işliyoruz?</h2><p>Görüşme talebi formunda yazdığınız ad soyad, telefon, e-posta, konu ve tercih ettiğiniz tarih.</p>
+<h2>Neden işliyoruz?</h2><p>Yalnızca görüşme talebinize dönüş yapmak ve randevuyu planlamak için. Hukuki dayanak: KVKK m. 5/2-c (bir sözleşmenin kurulmasıyla doğrudan ilgili olması) ve m. 5/2-f (meşru menfaat).</p>
+<h2>Ne kadar saklıyoruz?</h2><p>Görüşme gerçekleşmezse talep 6 ay sonra silinir. Vekâlet ilişkisi kurulursa yasal saklama süreleri uygulanır.</p>
+<h2>Kimlerle paylaşıyoruz?</h2><p>Kimseyle. Veriler Türkiye'de barındırılan sunucuda, şifreli bağlantı (HTTPS) ile saklanır.</p>
+<h2>Çerezler</h2><p>Bu site yalnızca çalışması için zorunlu çerezleri kullanır. Reklam veya izleme çerezi yoktur.</p>
+<h2>Haklarınız</h2><p>KVKK m. 11 kapsamındaki taleplerinizi ${C.eposta} adresine veya ${C.kep} KEP adresine iletebilirsiniz. Başvurunuz en geç 30 gün içinde yanıtlanır.</p>`}
+function rota(){
+  let p=(location.hash||'#ana').slice(1);if(!SAYFA[p])p='ana';
+  const m=document.getElementById('main');m.innerHTML=T[p]();
+  document.title=(p==='ana'?'':SAYFA[p]+' | ')+C.buro;
+  document.querySelectorAll('[data-nav]').forEach(a=>a.getAttribute('href')==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(p==='randevu')bagla();
+  document.body.dataset.page=p;
+  const nv=document.getElementById('nav');if(nv)nv.classList.remove('acik');const mb=document.getElementById('menu');if(mb)mb.setAttribute('aria-expanded','false');
+  if(rota.ilk){window.scrollTo(0,0);const h=m.querySelector('h1');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}
+  rota.ilk=true;
+}
+window.addEventListener('hashchange',rota);
+const mb=document.getElementById('menu');
+if(mb)mb.addEventListener('click',()=>{const n=document.getElementById('nav');const a=n.classList.toggle('acik');mb.setAttribute('aria-expanded',a)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const n=document.getElementById('nav');if(n&&n.classList.contains('acik')){n.classList.remove('acik');mb.setAttribute('aria-expanded','false');mb.focus()}}});
+/* Çerez bilgilendirmesi (yalnız zorunlu çerez) */
+const cz=document.getElementById('cerez');
+try{if(cz&&!localStorage.getItem('cz'))cz.hidden=false}catch(e){if(cz)cz.hidden=false}
+if(cz)cz.querySelector('button').addEventListener('click',()=>{cz.hidden=true;try{localStorage.setItem('cz','1')}catch(e){}});
+rota();
+}
+</script>
+</body>
+</html>
